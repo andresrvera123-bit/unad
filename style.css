@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f4f6f9;
+}
+
+/* Barra */
+nav{
+    background-color: #0d3b66;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2{
+    color: white;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Inicio */
+.principal{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.principal h1{
+    color: #0d3b66;
+    margin-bottom: 20px;
+}
+
+.principal p{
+    font-size: 20px;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.principal img{
+    width: 80%;
+    max-width: 800px;
+    border-radius: 15px;
+}
+
+/* Estudiantes */
+.estudiantes{
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.estudiantes h1{
+    color: #0d3b66;
+    margin-bottom: 30px;
+}
+
+/* Formulario */
+.formulario{
+    width: 80%;
+    max-width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.formulario input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Botones */
+button{
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background-color: #0d3b66;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #145da0;
+}
+
+/* Lista estudiantes */
+#listaEstudiantes{
+    margin-top: 30px;
+}
+
+.boton-estudiante{
+    display: block;
+    width: 300px;
+    margin: 15px auto;
+}
+
+/* Perfil */
+.panel-estudiante{
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.panel-estudiante h1{
+    color: #0d3b66;
+    margin-bottom: 30px;
+}
+
+/* Editor */
+.editor{
+    width: 80%;
+    max-width: 700px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.editor textarea,
+.editor input{
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Tarjetas */
+.tarjeta{
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.tarjeta p{
+    margin-bottom: 20px;
+}
+
+/* Imagen */
+.imagen{
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Documento */
+.documento{
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #0d3b66;
+    font-weight: bold;
+}
+
+/* Botón editar */
+.editar{
+    background-color: #f39c12;
+    margin-right: 10px;
+}
+
+.editar:hover{
+    background-color: #d68910;
+}

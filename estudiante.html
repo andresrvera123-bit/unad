@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Estudiante</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Barra -->
+    <nav>
+
+        <h2 id="tituloNav">Perfil Estudiante</h2>
+
+        <ul>
+            <li><a href="index.html#inicio">Inicio</a></li>
+            <li><a href="index.html#nosotros">Sobre Nosotros</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Perfil -->
+    <section class="panel-estudiante">
+
+        <h1 id="tituloEstudiante"></h1>
+
+        <div class="editor">
+
+            <textarea id="textoEstudiante"
+            rows="6"
+            placeholder="Escriba información"></textarea>
+
+            <input type="file"
+            id="archivoEstudiante"
+            multiple>
+
+            <button onclick="guardarInformacion()">
+                Guardar Información
+            </button>
+
+        </div>
+
+        <!-- Información -->
+        <div id="contenidoEstudiante"></div>
+
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="modalImagen">
+
+        <span class="cerrar-modal"
+        onclick="cerrarImagen()">
+            &times;
+        </span>
+
+        <img id="imagenGrande">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
